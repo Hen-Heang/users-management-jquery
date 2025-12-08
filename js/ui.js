@@ -71,7 +71,9 @@
             </td>
           </tr>
         `;
+        
         $tbody.append(row);
+
       });
     },
 
