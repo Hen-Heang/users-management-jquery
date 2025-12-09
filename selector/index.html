@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JQuery Selectors</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- Logic for apply selectors -->
+ <script>
+    $(document).ready(function(){
+        $("#colorBtn").click(function(){
+            $("#para1, #para2").css("background-color", "yellow");
+        });
+    });
+    // for hide & show paragraphs
+    $(document).ready(function(){
+        $("#hideBtn").click(function(){
+            $("#para1, #para2").hide();
+        });
+    });
+    $(document).ready(function(){
+        $("#showBtn").click(function(){
+            $("#para1, #para2").show();
+        });
+    });
+
+    // for tag name selector
+    $(document).ready(function(){
+        $(".colorBtn").click(function(){
+            $("p").css("background-color", "lightblue");
+        });
+    });
+    </script>
+</head>
+<body>
+    <h3> Id Selectors</h3>
+    <p id="para1">This is paragraph one.</p>
+    <p id="para2">This is paragraph two.</p>
+    <button id = "colorBtn">Change Color Background</button>
+
+<br>
+
+<!-- Button for hide paragraphs -->
+<button id = "hideBtn">Hide Paragraphs</button>
+<!-- Button for show paragraphs -->
+<button id = "showBtn">Show Paragraphs</button>
+
+
+<!-- JQuery by Tag Name Selectors -->
+<h3> Tag Name Selectors</h3>
+<p>This is paragraph three.</p>
+<p>This is paragraph four.</p>
+<button class = "colorBtn">Click here to change color</button>
+
+</body>
+</html>

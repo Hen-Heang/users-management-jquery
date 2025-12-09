@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JQuery Events</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- Logic of events -->
+    <script>
+        $(document).ready(function(){
+            $("p").click(function(){
+                alert("Welcome to my page");
+            });
+        });
+
+        // mouseenter and mouseleave events
+        $(document).ready(function(){
+            $(".box").mouseenter(function(){
+                $(this).css("background-color", "lightgreen");
+            });
+            $(".box").mouseleave(function(){
+                $(this).css("background-color", "lightgray");
+            });
+        });
+    </script>
+    <!-- Style -->
+<style>
+    p {
+        font-size: 20px;
+        color: blue;
+        cursor: pointer;
+    }
+</style>
+
+</head>
+<body>
+    <!-- Events click -->
+    <center>
+    <p>JQuery Events Click !</p>
+    </center>
+
+    <!-- Events mouseenter and mouseleave -->
+     <h2>Mouse Events Enter and Leave</h2>
+
+     <div class="box">Hover over me</div>
+
+        
+</body>
+</html>
